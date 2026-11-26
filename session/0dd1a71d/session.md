@@ -5,6 +5,13 @@
 
 ```0dd1a71d```
 
+## 20261126
+
+I have now used the 'to_site' script(s) from this session in my company Github Pages repo.
+
+* see [Github plaiground/session/0dd1a71d to_site scripts](https://github.com/kjelloh/plaiground/tree/main/session/0dd1a71d/to_site)
+* Used at [Github itfied/itfied_github_pages to_site scripts](https://github.com/itfied/itfied_github_pages/tree/main/to_site)
+
 ## 20261015
 
 I have now applied the mail-to-chime pipeline in sharedplanet git repo.

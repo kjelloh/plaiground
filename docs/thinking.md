@@ -6,12 +6,20 @@ I find that thinking by writing helps me focus on my goals and what may be done 
 * [chimes](../chime/index.md)
 * [Notes](../note/index.md) 
 
+## 20261126
+
+It seems I have not yet exposed the 'to_site' scripts I have developed to locally generate GitHub Pages as a seperate 'gem' thingy?
+
+I today chose to use to_site developed at session/0dd1a71d as 'the thing'.
+
+* See [Github plaiground/session/0dd1a71d to_site scripts](https://github.com/kjelloh/plaiground/tree/main/session/0dd1a71d/to_site)
+* Used at [Github itfied/itfied_github_pages to_site scripts](https://github.com/itfied/itfied_github_pages/tree/main/to_site)
+
 ## 20261106
 
 Ok, so these AI sessions kind-of work I think.
 
 Now I wonder how I shall navigate Claude to put together a production ready cratchit book keeping app from the parts I have developed in sessions?
-
 
 
 ## 20261016
